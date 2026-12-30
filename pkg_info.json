@@ -1,0 +1,8 @@
+{
+  "filename": "GenomeInfoDbData_1.2.15.tar.gz",
+  "maintainer": "Bioconductor Maintainer <maintainer@bioconductor.org>",
+  "package": "GenomeInfoDbData",
+  "source_ver": "src/contrib/GenomeInfoDbData_1.2.15.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/GenomeInfoDbData_1.2.15.tar.gz",
+  "version": "1.2.15"
+}
